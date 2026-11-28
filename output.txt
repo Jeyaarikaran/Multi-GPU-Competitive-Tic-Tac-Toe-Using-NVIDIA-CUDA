@@ -1,0 +1,77 @@
+CUDA devices detected: 1
+GPU 0: Tesla T4
+Mode: SINGLE GPU FALLBACK
+
+Initial board:
+ . | . | .
+---+---+---
+ . | . | .
+---+---+---
+ . | . | .
+
+Turn 1 | Player X | GPU 0 | Position 5 | 0.994 ms
+ . | . | .
+---+---+---
+ . | X | .
+---+---+---
+ . | . | .
+
+Turn 2 | Player O | GPU 0 | Position 9 | 0.027 ms
+ . | . | .
+---+---+---
+ . | X | .
+---+---+---
+ . | . | O
+
+Turn 3 | Player X | GPU 0 | Position 1 | 0.023 ms
+ X | . | .
+---+---+---
+ . | X | .
+---+---+---
+ . | . | O
+
+Turn 4 | Player O | GPU 0 | Position 7 | 0.029 ms
+ X | . | .
+---+---+---
+ . | X | .
+---+---+---
+ O | . | O
+
+Turn 5 | Player X | GPU 0 | Position 8 | 0.035 ms
+ X | . | .
+---+---+---
+ . | X | .
+---+---+---
+ O | X | O
+
+Turn 6 | Player O | GPU 0 | Position 2 | 0.023 ms
+ X | O | .
+---+---+---
+ . | X | .
+---+---+---
+ O | X | O
+
+Turn 7 | Player X | GPU 0 | Position 3 | 0.022 ms
+ X | O | X
+---+---+---
+ . | X | .
+---+---+---
+ O | X | O
+
+Turn 8 | Player O | GPU 0 | Position 6 | 0.022 ms
+ X | O | X
+---+---+---
+ . | X | O
+---+---+---
+ O | X | O
+
+Turn 9 | Player X | GPU 0 | Position 4 | 0.022 ms
+ X | O | X
+---+---+---
+ X | X | O
+---+---+---
+ O | X | O
+
+Final result: Draw
+Total move processing time: 1.197 ms
+Game history saved to game_history.csv
